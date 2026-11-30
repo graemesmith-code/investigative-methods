@@ -1,5 +1,31 @@
 # Rabbit review — 30 November 2026
 
+## Publication update — 30 November 2026
+
+After the review, the owner approved all five changes. All five are now accepted in Rabbit. The GitHub listing is new; two patent notes update existing records; the two New South Wales decisions reconcile the queue with geographic corrections already applied on 20 November. No source was duplicated and no collection route was enabled.
+
+The complete queue was reread after publication: 150 submissions across three pages, `can_review=true` on every page, zero pending or needs_info. Rabbit now reports **1,679 sources and 2,652 access methods**, an increase of one source and its access method.
+
+The patent export decision includes the warning that loading beyond 20,000 results drops older matches, so searches should be split before export. Documentation remains distinct from a checked data sample; no export, sign-in flow or direct patent PDF response was tested.
+
+### Publication audit
+
+| Proposal | Result | Published (UTC) |
+| --- | --- | --- |
+| PROP-1f4114d2-170f-43e5-89df-f16ea3c08354 | Accepted | 2026-11-30T12:31:08.760Z |
+| PROP-d1843548-5754-4928-a64f-f0c00c2032c8 | Accepted — existing record correction | 2026-11-30T12:30:54.748Z |
+| PROP-dd8e824f-7cd3-4625-b042-82c58d6354cb | Accepted — existing record correction | 2026-11-30T12:30:38.796Z |
+| PROP-b3c8c34f-d8f4-4d9a-8e60-d11b2db028ba | Accepted — existing record correction | 2026-11-30T12:30:25.714Z |
+| PROP-b902ebaa-76e1-490c-9473-02496014f6a7 | Accepted — existing record correction | 2026-11-30T12:30:08.519Z |
+
+New GitHub records: `SYS-ADD-1f4114d2-170f-43e5-89df-f16ea3c08354` and `AP-ADD-1f4114d2-170f-43e5-89df-f16ea3c08354`. Accepted decisions use the existing publication controls, version checks and content fingerprints; private authorization references were not copied to public catalog descriptions.
+
+The public update headlines were edited to describe the GitHub addition, the 4 December patent-login condition, the export buffer limit, and the two Australian reconciliations. The existing public-notice checks and production build passed. Site source commit: `0d2085d9f2b792d254d264468004ab2c0ebedb24`. Version 32 deployed successfully. The live page at https://graemesmith.com/rabbit/ was checked after deployment: all three latest headlines, their timestamps and the updated totals are visible.
+
+---
+
+## Original review before approval
+
 Five proposals await review: one new source and four corrections, including one correction to an existing access method. No new access-route proposals are pending.
 
 Recommendations: **ACCEPT 3; MERGE 2; HOLD 0; DECLINE 0.** These are recommendations, not decisions. No Rabbit proposals, records or collection settings were changed.
