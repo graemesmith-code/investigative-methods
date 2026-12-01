@@ -3,6 +3,53 @@
   "reviewed_at": "2026-11-09",
   "scope": "12 access-route entries; dated supplement preserving original Rabbit SYS/AP records and historical totals.",
   "status": "Documentation review only. No bulk collection, account creation, credential generation, purchase, outreach or authenticated API test.",
+  "access_updates": [
+    {
+      "reviewed_at": "2026-11-29",
+      "announced_at": "2026-11-23",
+      "effective_at": "2026-12-04",
+      "headline": "The U.S. patent office’s search site will require a login from December 4.",
+      "corrections": [
+        {
+          "target_id": "SYS-0772",
+          "name": "The U.S. patent office’s search site will require a login from December 4.",
+          "access": "Free browser search with a USPTO.gov account from 2026-12-04",
+          "note": "From December 4, 2026, a USPTO.gov account is required for Basic and Advanced Patent Public Search, which cover U.S. patents and published applications. Existing account holders are already registered. The separate Open Data Portal has required an account since June 18, 2026. The announcement does not specify what will happen to previously issued links to individual patent PDFs. Search results load in batches and family grouping affects exports. The linked access method is AP-1720.",
+          "url": "https://www.uspto.gov/patents/search/patent-public-search",
+          "evidence_url": "https://www.uspto.gov/about-us/news-updates/patent-public-search-require-registration-access-beginning-dec-4-2026"
+        },
+        {
+          "target_id": "AP-1720",
+          "name": "How to export U.S. patent search results after sign-in.",
+          "access": "Registered browser search and manual metadata export from 2026-12-04",
+          "note": "The free browser search will require a USPTO.gov account from December 4, 2026. In Advanced Search, load all result batches of 500 before exporting. Each CSV can contain up to 10,000 documents and the results buffer holds up to 20,000. Expand the + on family rows to include other U.S. family members. A direct PDF link opens a known publication. Its sign-in behavior after December 4 remains unverified. The notice documents browser access. It grants no permission for automated collection. Export documentation: https://www.uspto.gov/patents/search/patent-public-search/faqs.",
+          "url": "https://www.uspto.gov/patents/search/patent-public-search",
+          "evidence_url": "https://www.uspto.gov/about-us/news-updates/patent-public-search-require-registration-access-beginning-dec-4-2026"
+        }
+      ],
+      "related_routes": {
+        "RAB-PATENTS-20261109-01": "Separate Open Data Portal registration from 2026-06-18. The portal distributes raw grant and published-application files. Its programming interface requires a key.",
+        "RAB-PATENTS-20261109-02": "PatentsView bulk tables and long text are distributed through the Open Data Portal.",
+        "RAB-PATENTS-20261109-11": "Google BigQuery requires a Google account and project. Its publications table documents worldwide bibliographic fields and U.S. claims and descriptions. Current release coverage was not verified."
+      },
+      "verification": {
+        "browser_registration": "Publisher announcement. Post-effective-date enforcement untested.",
+        "official_pdf": "One known grant rendered in the browser before the effective date. Later access unverified.",
+        "google_patents": "One claims-field query returned the expected U.S. grant.",
+        "epo_linked_data": "One anonymous record request returned HTTP 429.",
+        "bulk_and_hosted_queries": "Documentation reviewed. No authenticated download or database query."
+      },
+      "sources": [
+        "https://www.uspto.gov/about-us/news-updates/patent-public-search-require-registration-access-beginning-dec-4-2026",
+        "https://www.uspto.gov/patents/search/patent-public-search/faqs",
+        "https://www.uspto.gov/about-us/news-updates/uspto-open-data-portal-require-registration-access-beginning-june-18-2026",
+        "https://www.uspto.gov/sites/default/files/documents/PDF-links-QRG-Patent-Public-Search.pdf",
+        "https://github.com/google/patents-public-data/blob/master/tables/dataset_Google%20Patents%20Public%20Datasets.md",
+        "https://support.google.com/faqs/answer/7049588?hl=en",
+        "https://www.epo.org/en/searching-for-patents/data/linked-open-data"
+      ]
+    }
+  ],
   "entries": [
     {
       "id": "RAB-PATENTS-20261109-01",
