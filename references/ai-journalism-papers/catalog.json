@@ -1,7 +1,63 @@
 {
   "schema_version": 1,
   "created_on": "2026-11-30",
-  "updated_on": "2026-11-30",
-  "papers": [],
-  "briefs": []
+  "updated_on": "2026-12-07",
+  "papers": [
+    {
+      "id": "arxiv-2612.02638",
+      "title": "AI Agents Enable Mass Profiling",
+      "authors": [
+        "Daniel Paleka",
+        "Simon Lermen",
+        "Guy Galun",
+        "Florian Tramèr"
+      ],
+      "institution": [
+        "ETH Zurich",
+        "Cedar Research",
+        "METR"
+      ],
+      "publication_date": "2026-12-01",
+      "first_selected": "2026-12-07",
+      "identifiers": {
+        "arxiv": "2612.02638",
+        "doi": "10.48550/arXiv.2612.02638"
+      },
+      "source_url": "https://arxiv.org/abs/2612.02638",
+      "topics": [
+        "iterative investigation",
+        "cost evaluation",
+        "source protection",
+        "verification"
+      ],
+      "relevance_summary": "Costed comparison of iterative automated research and professional investigation, with substantial reproducibility and privacy limits.",
+      "reading_verdict": "Read in full",
+      "note_path": "papers/arxiv-2612.02638/README.md",
+      "versions": [
+        {
+          "version": "v1",
+          "date": "2026-12-01",
+          "source_url": "https://arxiv.org/pdf/2612.02638v1",
+          "assessment_date": "2026-12-07",
+          "peer_review_status": "preprint; peer review not established",
+          "licence": "CC BY 4.0",
+          "licence_evidence": "https://arxiv.org/abs/2612.02638v1",
+          "archive_status": "full_text",
+          "file_path": "papers/arxiv-2612.02638/v1.pdf",
+          "byte_size": 738597,
+          "sha256": "a984f5b52024c545aa77b10a78df078990ef3cb4810d49e37b8450f423b1aa1a",
+          "link_only_reason": null
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "date": "2026-12-07",
+      "path": "briefs/2026-12-07.md",
+      "selected_paper_ids": [
+        "arxiv-2612.02638"
+      ]
+    }
+  ]
 }

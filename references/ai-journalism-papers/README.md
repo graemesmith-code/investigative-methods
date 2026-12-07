@@ -6,7 +6,7 @@ Each record explains what the paper changes for a reporter, what the evidence ac
 
 ## Status
 
-Archive established on 30 November 2026. Weekly additions start with the next research brief, scheduled for 7 December 2026. Earlier briefs have not been backfilled. No paper records or full-text files have been added yet.
+Archive established on 30 November 2026. Updated 7 December 2026: one academic-paper record and one licensed full-text PDF. Earlier briefs have not been backfilled.
 
 ## Paper index
 
@@ -14,10 +14,11 @@ Add new entries here, newest selection first. Keep one canonical record per pape
 
 | First selected | Paper and relevance note | Topic / reporting use | Reading verdict | Full text |
 | --- | --- | --- | --- | --- |
+| 2026-12-07 | [AI Agents Enable Mass Profiling](papers/arxiv-2612.02638/README.md) | Iterative investigation; cost; source protection | Read in full | [PDF v1](papers/arxiv-2612.02638/v1.pdf) · [Source](https://arxiv.org/abs/2612.02638) |
 
 ## Weekly briefs
 
-Dated briefs will appear under `briefs/YYYY-MM-DD.md` and be linked here as they are added.
+- [7 December 2026](briefs/2026-12-07.md): costed automated investigation and chatbot source contamination.
 
 ## What each entry preserves
 
